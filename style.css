@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(51, 47, 6);
+    color: white;
+    font-size: 1.2rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav a{
+    margin-right: 12px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    transition: ease;
+    transition-duration: 1.0s;
+    background-color: #7878d8;
+    padding: 0px 4px;
+    border-radius: 4px;
+}
+
+a :active{
+    transition: ease;
+    transition-duration: 1.0s;
+    background-color: rgb(97, 97, 221);
+    padding: 0px 4px;
+    border-radius: 4px;
+}
